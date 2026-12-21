@@ -60,4 +60,15 @@ GitHub Release 工作流会自动生成 `win-x64` 自包含压缩包。
 
 ## 许可证
 
-本项目采用 [Selective Freedom License (SFL) v1.0](https://github.com/bighamx/MIT-NoHuawei) 授权，详见 [LICENSE](LICENSE)。
+本项目采用 [Selective Freedom License (SFL) v2.0](https://github.com/bighamx/MIT-NoHuawei) 授权，详见 [LICENSE](LICENSE)。
+
+<!-- sfl-2.0-license -->
+## License / 许可证
+
+Original work owned by this project's copyright holders is licensed under [Selective Freedom License (SFL) v2.0](LICENSE). Third-party code, assets, dependencies, and submodules retain their respective licenses and notices.
+
+本项目版权所有者拥有并有权授权的原创内容采用 SFL v2.0；第三方代码、素材、依赖及子模块继续遵循各自许可证与版权声明。
+
+SFL v2.0 excludes Huawei and Anthropic as defined in LICENSE and requires downstream preservation of those exclusions. Combining MITNC-1.0 material requires retaining its license and notices as well (Section 4.4). Earlier copies keep their original grants.
+
+SFL v2.0 排除 LICENSE 定义的华为与 Anthropic，并要求下游保留排除条款。与 MITNC-1.0 材料组合时，还须保留其许可证和声明（第 4.4 节）；旧副本此前已获授的许可不受影响。

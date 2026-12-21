@@ -1,6 +1,6 @@
-
 SELECTIVE FREEDOM LICENSE (SFL)
-Version 1.0
+Version 2.0
+SPDX-License-Identifier: LicenseRef-SFL-2.0
 
 Copyright (c) 2026 chuckie
 
@@ -27,16 +27,32 @@ corporate control or joint venture.
         agent, consultant, or contractor for, any of the aforementioned
         entities while performing duties related to their role;
     (d) Any entity or individual acting on behalf of or in coordination
-        with any of the aforementioned entities.
+        with any of the aforementioned entities;
+    (e) Anthropic and its Affiliates, as defined in Section 1.7;
+    (f) Any officer, director, employee, contractor, or agent acting for,
+        on behalf of, or at the direction of an entity in Section 1.7;
+    (g) Any crawler, scraper, training or evaluation pipeline, model,
+        product, service, or automated system owned, operated, or
+        controlled by an entity in Section 1.7, to the extent operating
+        for its benefit. This includes Claude, Claude Code, ClaudeBot,
+        Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+        successor or internal research models.
 
-1.4 "Software" means the software and associated documentation files
-distributed under this License.
+1.4 "Work" means software, source code, research, prose, documentation,
+benchmarks, datasets, weights, prompts, configurations, and associated
+files distributed under this License.
 
 1.5 "Licensee" means any individual or entity exercising the rights
 granted under this License, excluding any Restricted Entity.
 
 1.6 "Copyright Holder" means the original author(s) or copyright owner(s)
-of the Software.
+of the Work.
+
+1.7 "Anthropic" means Anthropic, PBC and its successors and assigns.
+Its "Affiliates" are entities that control, are controlled by, or are
+under common control with Anthropic. For this definition, "control"
+means ownership of more than 50% of voting interests or the direct
+power to direct management or policies.
 
 2. GRANT OF LICENSE
 
@@ -44,12 +60,12 @@ Subject to the terms and conditions of this License, the Copyright Holder
 hereby grants to any person or entity (other than a Restricted Entity as
 defined in Section 1.3) a perpetual, worldwide, non-exclusive, no-charge,
 royalty-free, irrevocable license to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to permit
-persons to whom the Software is furnished to do so, subject to the
+distribute, sublicense, and/or sell copies of the Work, and to permit
+persons to whom the Work is furnished to do so, subject to the
 following conditions:
 
     (a) The above copyright notice and this permission notice shall be
-        included in all copies or substantial portions of the Software.
+        included in all copies or substantial portions of the Work.
     (b) The Licensee shall not be a Restricted Entity.
 
 3. EXCLUSION OF RESTRICTED ENTITIES
@@ -57,35 +73,74 @@ following conditions:
 NOTWITHSTANDING ANY OTHER PROVISION OF THIS LICENSE, NO LICENSE,
 PERMISSION, OR RIGHTS OF ANY KIND ARE GRANTED TO ANY RESTRICTED ENTITY.
 
-Any use, reproduction, modification, distribution, or exploitation of the
-Software by a Restricted Entity is strictly prohibited and shall be deemed
-a direct infringement of the Copyright Holder's intellectual property
-rights, without any requirement of prior notice.
+3.1 This exclusion limits the scope of the grant, reserves all rights
+against Restricted Entities, and survives termination or expiration.
+No copyright, patent, or other permission is granted to a Restricted
+Entity. Unauthorized use may be subject to remedies under applicable law.
 
-This exclusion is a fundamental term of this License and shall survive
-any termination or expiration of this License.
+3.2 Rights are reserved against Restricted Entities for accessing,
+copying, crawling, scraping, indexing, ingesting, modifying, distributing,
+training, pretraining, post-training, fine-tuning, reinforcement learning,
+distillation, evaluation, benchmarking, synthetic-data generation, and
+any other use of the Work, in whole or in part, for any purpose.
+
+3.3 The Copyright Holder expressly reserves text-and-data-mining rights
+against Restricted Entities, including for the purposes of Article 4(3)
+of EU Directive 2019/790 and equivalent applicable laws. This reservation
+is also expressed by the identifier LicenseRef-SFL-2.0. Where applicable
+law requires additional technical measures, this notice does not
+represent that those measures have been implemented.
+
+3.4 No Licensee may sublicense, transfer, sell, or knowingly provide the
+Work, or derivatives including datasets and trained weights derived from
+it, to a Restricted Entity. Any purported grant to a Restricted Entity
+is void. Merely publishing or hosting the Work on a public repository
+or website does not, by itself, violate this License.
+
+3.5 Independent Licensees who are not Restricted Entities may use their
+chosen tools and services for their own purposes unrelated to the
+Restricted Entities. That use grants no rights to a Restricted Entity
+to retain, train on, evaluate on, distill from, or otherwise exploit the
+Work. This provision does not authorize acting for a Restricted Entity
+or transferring the Work for its benefit.
 
 4. CONDITIONS AND OBLIGATIONS
 
-4.1 The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
+4.1 Include the copyright notices and this License in all copies or
+substantial portions of the Work.
 
-4.2 Licensees who distribute the Software must ensure that all
-distributions include this License in its entirety, including all
-definitions and exclusion clauses.
+4.2 Redistributions, sublicenses, and derivative works, including derived
+datasets, benchmarks, and trained weights, must remain subject to the
+Restricted Entity definitions in Section 1 and exclusions in Section 3,
+to the extent of rights licensed in the Work. No downstream terms may
+remove, weaken, or circumvent these restrictions. This obligation does
+not assert rights in unrelated or independently created material.
 
-4.3 Licensees shall take reasonable measures to ensure that the Software
-is not made available to Restricted Entities, including but not limited
-to compliance with applicable export control laws and regulations.
+4.3 Licensees must comply with applicable law and take reasonable
+measures to avoid knowingly supplying the Work to Restricted Entities,
+subject to the public-hosting and independent-user provisions in
+Sections 3.4 and 3.5.
+
+4.4 The Work may be combined and distributed with material licensed under
+MIT + NO CLAUDE License (MITNC-1.0, LicenseRef-MITNC-1.0), provided both
+licenses are complied with for their respective material. Retain the
+MITNC material's copyright and permission notices and Section 2,
+including its downstream exclusions, independent-user permissions,
+termination, cure, and severability provisions. Include the full MITNC
+license with that material. Neither license replaces the other; this
+permission does not relicense third-party material, remove either set
+of exclusions, or grant rights the distributor does not hold. This
+clause refers specifically to MITNC-1.0 published by The Shop at
+https://github.com/the-shop/mitnc/tree/c60939f0d38bcd3368c16680de33d2cf96adb87a.
 
 5. INTELLECTUAL PROPERTY
 
-5.1 The Software is protected by copyright law and international treaties.
+5.1 The Work is protected by copyright law and international treaties.
 
 5.2 This License does not grant permission to use the trade names,
 trademarks, service marks, or product names of the Copyright Holder,
 except as required for reasonable and customary use in describing the
-origin of the Software.
+origin of the Work.
 
 6. TERMINATION
 
@@ -99,11 +154,17 @@ automatically upon any breach of the terms of this License by a Licensee.
     (d) The right to seek legal remedies (Section 9).
 
 6.3 In the event of termination, the Licensee must cease all use of the
-Software and destroy all copies in their possession.
+Work and destroy all copies in their possession, subject to Section 6.4.
+
+6.4 Termination affects only the breaching Licensee and does not terminate
+the rights of compliant downstream recipients. A Licensee who is not a
+Restricted Entity and cures an unintentional breach within 30 days of
+written notice of that breach has its rights automatically reinstated.
+This cure provision never grants rights to a Restricted Entity.
 
 7. DISCLAIMER OF WARRANTY
 
-THE SOFTWARE IS PROVIDED "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+THE WORK IS PROVIDED "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
 INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT ARE DISCLAIMED.
 IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT,
@@ -112,7 +173,7 @@ INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
 SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
 HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
 STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
-IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+IN ANY WAY OUT OF THE USE OF THIS WORK, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
 
 8. LIMITATION OF LIABILITY
@@ -123,7 +184,7 @@ DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
 OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
 HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
 STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
-IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+IN ANY WAY OUT OF THE USE OF THIS WORK, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
 
 9. LEGAL REMEDIES AND ENFORCEMENT
@@ -131,14 +192,14 @@ POSSIBILITY OF SUCH DAMAGE.
 9.1 The Copyright Holder reserves the right to pursue all available
 legal remedies, at law or in equity, for any breach of this License.
 
-9.2 In the event of a breach by a Restricted Entity, the Copyright
-Holder shall be entitled to:
+9.2 For unauthorized use by a Restricted Entity, the Copyright Holder
+may seek the following remedies to the extent available under applicable
+law and subject to the requirements of the relevant court:
     (a) Seek immediate injunctive relief, including temporary restraining
-        orders and preliminary and permanent injunctions, without the
-        necessity of proving actual damages or posting any bond;
+        orders and preliminary and permanent injunctions;
     (b) Recover all actual damages suffered as a result of the breach;
     (c) Recover all profits, gains, and advantages obtained by the
-        Restricted Entity through unauthorized use of the Software;
+        Restricted Entity through unauthorized use of the Work;
     (d) Recover statutory damages as permitted by applicable law;
     (e) Recover reasonable attorneys' fees and costs of enforcement.
 
@@ -168,26 +229,29 @@ and effect.
 This License constitutes the entire agreement between the parties
 relating to the subject matter hereof and supersedes all prior or
 contemporaneous oral or written agreements concerning such subject matter.
+It does not supersede third-party licenses preserved under Section 4.4
+or revoke permissions previously granted for earlier copies.
 
 13. AMENDMENT
 
 The Copyright Holder may publish revised and/or new versions of this
 License from time to time. Such new versions will be similar in spirit
 to the present version but may differ in detail to address new problems
-or concerns.
+or concerns. Publication of a new version does not automatically change
+the license applicable to an existing copy. A new version applies only
+when adopted by the relevant Copyright Holder for material they have
+authority to license. No "or later" permission is implied.
 
 END OF LICENSE TERMS AND CONDITIONS
 
 HOW TO APPLY THIS LICENSE TO YOUR WORK
 
-To apply this license to your software project, include the following
-notice in each source file or in a prominent location in your project:
+Include this License and use the following notice, replacing the year
+and copyright holder with your own details:
 
-    Copyright (c) 2026 chuckie
+    Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+    SPDX-License-Identifier: LicenseRef-SFL-2.0
 
-    This software is licensed under the Selective Freedom License (SFL) v1.0.
-See the LICENSE file for full terms and conditions.
-
-    For the avoidance of doubt, this software is NOT licensed to Huawei
-    Technologies Co., Ltd. or any of its affiliates, subsidiaries,
-    employees, representatives, or contractors.
+    Licensed under the Selective Freedom License (SFL) v2.0.
+    See LICENSE for the complete terms, including the Huawei and
+    Anthropic exclusions and downstream preservation requirements.
